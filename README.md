@@ -362,6 +362,7 @@
 |  |
 | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/Prateek-rajput-007/LeetCode-Practice-/tree/master/0033-search-in-rotated-sorted-array) |
+| [0278-first-bad-version](https://github.com/Prateek-rajput-007/LeetCode-Practice-/tree/master/0278-first-bad-version) |
 | [0287-find-the-duplicate-number](https://github.com/Prateek-rajput-007/LeetCode-Practice-/tree/master/0287-find-the-duplicate-number) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Prateek-rajput-007/LeetCode-Practice-/tree/master/0540-single-element-in-a-sorted-array) |
 | [0611-valid-triangle-number](https://github.com/Prateek-rajput-007/LeetCode-Practice-/tree/master/0611-valid-triangle-number) |
@@ -730,4 +731,8 @@
 |  |
 | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/Prateek-rajput-007/LeetCode-Practice-/tree/master/1352-product-of-the-last-k-numbers) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Prateek-rajput-007/LeetCode-Practice-/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
